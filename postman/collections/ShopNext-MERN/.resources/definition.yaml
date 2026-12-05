@@ -1,0 +1,11 @@
+$kind: collection
+variables:
+  - key: endpoint
+    value: http://localhost:5000
+    disabled: false
+  - key: json_web_token_0g88
+    secret: true
+    disabled: false
+  - key: json_web_token_115g
+    secret: true
+    disabled: false

@@ -1,0 +1,48 @@
+$kind: http-request
+name: ADMIN -- Create New Product
+description: |-
+  Generated from cURL: curl --location 'http://localhost:5000/api/products' \
+  --header 'Authorization: Bearer YOUR_TOKEN_HERE' \
+  --form 'name="Product Name"' \
+  --form 'description="Product Description"' \
+  --form 'price="99.99"' \
+  --form 'category="Electronics"' \
+  --form 'stock="50"' \
+  --form 'image=@"/path/to/image.jpg"'
+url: http://localhost:5000/api/products/
+method: POST
+headers:
+  Authorization: Bearer YOUR_TOKEN_HERE
+body:
+  type: formdata
+  content:
+    - type: text
+      key: name
+      value: Product Name 1
+      disabled: false
+    - type: text
+      key: description
+      value: Product Description
+      disabled: false
+    - type: text
+      key: price
+      value: "99"
+      disabled: false
+    - type: text
+      key: category
+      value: Electronics
+      disabled: false
+    - type: text
+      key: stock
+      value: "50"
+      disabled: false
+    - type: file
+      key: image
+      src:
+        - /C:/Users/Pratyush/OneDrive/Pictures/Screenshots/Screenshot 2026-11-15 020553.png
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_115g}}"
+order: 3000
