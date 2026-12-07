@@ -1,5 +1,5 @@
 $kind: http-request
-name: My Orders
+name: Admin -- Analytics
 description: |-
   Generated from cURL: curl --location '[http://localhost:5000/api/orders](http://localhost:5000/api/orders)'  
   \--header 'Authorization: Bearer YOUR_TOKEN_HERE'  

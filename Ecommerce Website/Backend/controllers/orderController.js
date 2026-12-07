@@ -16,7 +16,7 @@ const addOrderItems = async (req, res) => {
       });
       const createdOrder = await order.save();
 
-      // Send Order Confirmation Email
+    
       const message = `
         <h2>Order Confirmation</h2>
         <p>Hello ${req.user.name},</p>
